@@ -40,3 +40,10 @@ rustdoc-args = [
 
 [patch.crates-io]
 unicode-xid = { git = "https://github.com/dtolnay-contrib/unicode-xid", branch = "unicode17.0.0" }
+
+[dependencies]
+core = { version = '1.0.0', optional = true, package = 'rustc-std-workspace-core' }
+
+[features]
+rustc-dep-of-std = ["dep:core"]
+
